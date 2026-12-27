@@ -1,0 +1,21 @@
+# Python / кэши
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Архивы и большие данные
+*.zip
+nutrition/data/images/
+
+runs/smoke/
+
+
+scripts/eda_plots/
+scripts/dish_enriched.csv
+# Локальные настройки / логи
+.env
+*.log
+.vscode/
